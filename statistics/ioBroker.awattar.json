@@ -1,1 +1,1 @@
-{}
+{"0066":{"issue":"[W0066] \"@types/node\":\"^26.6.7\" at [package.json](https://github.com/sirjojo69/ioBroker.awattar/blob/master/package.json) allows major version greater than 22. Downgrade to node.js 22.x.x to avoid wrong typing is recommended.","adapter":"sirjojo69/ioBroker.awattar","timestamp":"Mon, 30 Nov 2026 17:32:58 GMT"}}
