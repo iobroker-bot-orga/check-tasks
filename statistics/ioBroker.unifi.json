@@ -1,1 +1,1 @@
-{"5005":{"issue":"[S5005] Plain setTimeout() found in source files (src/main.ts). Please use this.setTimeout() or adapter.setTimeout() instead.","adapter":"iobroker-community-adapters/ioBroker.unifi","timestamp":"Fri, 27 Nov 2026 08:10:18 GMT"}}
+{"5005":{"issue":"[S5005] Plain setTimeout() found in source files (src/main.ts). Please use this.setTimeout() or adapter.setTimeout() instead.","adapter":"iobroker-community-adapters/ioBroker.unifi","timestamp":"Fri, 04 Dec 2026 16:09:40 GMT"}}
