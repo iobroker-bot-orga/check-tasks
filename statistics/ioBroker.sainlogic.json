@@ -1,1 +1,1 @@
-{}
+{"5508":{"issue":"[W5508] attribute \"xs\" for sendTo should specify a value of \"12\" at admin/jsonConfig.json/items/cleanup/selectAllObsoleteStates","adapter":"phifogg/ioBroker.sainlogic","timestamp":"Tue, 08 Dec 2026 08:40:41 GMT"}}
