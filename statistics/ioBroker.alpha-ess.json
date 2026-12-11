@@ -1,1 +1,1 @@
-{}
+{"5005":{"issue":"[S5005] Plain setTimeout() found in source files (main.js). Please use this.setTimeout() or adapter.setTimeout() instead.","adapter":"Gaspode69/ioBroker.alpha-ess","timestamp":"Fri, 11 Dec 2026 09:37:27 GMT"}}
