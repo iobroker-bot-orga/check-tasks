@@ -1,1 +1,1 @@
-{}
+{"3056":{"issue":"[S3056] \"test-and-release.yml\": workflow [run #451](https://github.com/pdbjjens/ioBroker.vbus-gw/actions/runs/35331297176) for current release 0.4.0 is older than 90 days; log files might no longer be available.","adapter":"pdbjjens/ioBroker.vbus-gw","timestamp":"Fri, 18 Dec 2026 05:00:03 GMT"}}
