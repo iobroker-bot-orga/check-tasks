@@ -74,7 +74,6 @@
     "viessmannapi": "2019-02-10T21:24:53Z",
     "vis-3dmodel": "2021-04-17T17:35:07Z",
     "vis-material-webfont": "2020-01-09T23:16:37Z",
-    "vofo-speedtest": "2021-07-01T21:02:43Z",
     "wamo": "2022-10-14T11:33:49Z",
     "waterkotte-easycon": "2024-04-12T11:07:35Z",
     "weblogin": "2021-04-17T17:35:07Z",
@@ -124,5 +123,7 @@
     "salus": "2026-11-25T20:02:06Z",
     "suru-watermonitor": "2026-11-25T15:38:18Z",
     "vw-connect": "2020-01-09T23:16:37Z",
-    "music-assistant": "2026-11-11T12:55:46Z"
+    "music-assistant": "2026-11-11T12:55:46Z",
+    "bosch-smart-home-camera": "2026-07-04T18:41:04Z",
+    "voice": "2026-11-25T20:02:06Z"
 }
