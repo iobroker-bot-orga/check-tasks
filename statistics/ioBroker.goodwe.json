@@ -1,1 +1,1 @@
-{}
+{"3031":{"issue":"[E3031] Latest workflow run of \"test-and-release.yml\" on branch \"main\" failed [run #194](https://github.com/typhosj/ioBroker.goodwe/actions/runs/51394878973).","adapter":"typhosj/ioBroker.goodwe","timestamp":"Fri, 25 Dec 2026 01:20:13 GMT"},"3052":{"issue":"[W3052] \"test-and-release.yml\": could not retrieve log for job \"adapter-tests (26.x, macos-latest)\" in [run #194](https://github.com/typhosj/ioBroker.goodwe/actions/runs/51394878973) on branch \"main\".","adapter":"typhosj/ioBroker.goodwe","timestamp":"Fri, 25 Dec 2026 01:20:13 GMT"}}
