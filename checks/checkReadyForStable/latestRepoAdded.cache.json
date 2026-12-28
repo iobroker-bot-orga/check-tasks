@@ -119,7 +119,6 @@
     "mtec": "2026-11-18T16:50:39Z",
     "prometheus": "2026-11-18T16:50:39Z",
     "salus": "2026-11-25T20:02:06Z",
-    "suru-watermonitor": "2026-11-25T15:38:18Z",
     "vw-connect": "2020-01-09T23:16:37Z",
     "music-assistant": "2026-11-11T12:55:46Z",
     "bosch-smart-home-camera": "2026-07-04T18:41:04Z",
@@ -127,5 +126,6 @@
     "wifiwhirl": "2026-12-15T17:28:35Z",
     "awekas-connector": "2026-12-01T20:08:23Z",
     "philips-air-cloud": "2026-11-30T15:08:44Z",
-    "smart-text2command": "2026-11-25T20:02:06Z"
+    "smart-text2command": "2026-11-25T20:02:06Z",
+    "pondpump": "2026-08-22T17:42:22Z"
 }
