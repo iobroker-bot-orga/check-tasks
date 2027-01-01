@@ -1,1 +1,1 @@
-{}
+{"1104":{"issue":"[W1104] allowInit is only used with scheduled adapters and should be removed","adapter":"raschy/ioBroker.airquality","timestamp":"Fri, 01 Jan 2027 00:00:18 GMT"},"5063":{"issue":"[W5063] JSON formatting in \"admin/jsonConfig.json\" is hard to read (mixed indentation). Please use consistent indentation and proper line breaks.","adapter":"raschy/ioBroker.airquality","timestamp":"Fri, 01 Jan 2027 00:00:18 GMT"}}
