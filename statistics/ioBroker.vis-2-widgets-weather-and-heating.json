@@ -1,1 +1,1 @@
-{}
+{"5605":{"issue":"[W5605] i18n \"src-widgets/src/i18n\" language \"zh-cn\" has 1 outdated key(s) not present in English: jira","adapter":"rg-engineering/ioBroker.vis-2-widgets-weather-and-heating","timestamp":"Fri, 01 Jan 2027 06:46:40 GMT"},"0078":{"issue":"[W0078] Remove obsolete devDependencies eslint-plugin-react when using \"@iobroker/eslint-config\".","adapter":"rg-engineering/ioBroker.vis-2-widgets-weather-and-heating","timestamp":"Fri, 01 Jan 2027 06:46:40 GMT"}}
