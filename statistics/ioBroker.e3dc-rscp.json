@@ -1,1 +1,1 @@
-{}
+{"3056":{"issue":"[S3056] \"test-and-release.yml\": workflow [run #1113](https://github.com/git-kick/ioBroker.e3dc-rscp/actions/runs/37020351520) for current release 1.4.6 is older than 90 days; log files might no longer be available.","adapter":"git-kick/ioBroker.e3dc-rscp","timestamp":"Fri, 01 Jan 2027 01:15:51 GMT"},"8004":{"issue":"[W8004] Please process PR [[#387] \"[iobroker-bot] Fix Copyright Year\"](https://github.com/git-kick/ioBroker.e3dc-rscp/issues/387)","adapter":"git-kick/ioBroker.e3dc-rscp","timestamp":"Fri, 01 Jan 2027 01:15:51 GMT"}}
