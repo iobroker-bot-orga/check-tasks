@@ -1,1 +1,1 @@
-{"3056":{"issue":"[S3056] \"test-and-release.yml\": workflow [run #479](https://github.com/MiRo1310/ioBroker.midas-aquatemp/actions/runs/36310412477) for current release 1.3.5 is older than 90 days; log files might no longer be available.","adapter":"MiRo1310/ioBroker.midas-aquatemp","timestamp":"Sat, 26 Dec 2026 10:16:40 GMT"}}
+{"8004":{"issue":"[W8004] Please process PR [[#188] \"[iobroker-bot] Fix Copyright Year\"](https://github.com/MiRo1310/ioBroker.midas-aquatemp/issues/188)","adapter":"MiRo1310/ioBroker.midas-aquatemp","timestamp":"Fri, 01 Jan 2027 03:35:16 GMT"}}
